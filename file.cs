@@ -1,0 +1,1 @@
+System.Console.WriteLine("работа с ветками через git bash");
